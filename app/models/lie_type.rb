@@ -1,0 +1,2 @@
+class LieType < ApplicationRecord
+end

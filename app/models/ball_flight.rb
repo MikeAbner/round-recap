@@ -1,0 +1,2 @@
+class BallFlight < ApplicationRecord
+end

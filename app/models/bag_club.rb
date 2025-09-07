@@ -1,0 +1,2 @@
+class BagClub < ApplicationRecord
+end

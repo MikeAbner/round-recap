@@ -1,0 +1,2 @@
+class LaunchDirection < ApplicationRecord
+end

@@ -1,0 +1,2 @@
+class ShotRating < ApplicationRecord
+end

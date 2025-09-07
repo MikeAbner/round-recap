@@ -1,0 +1,2 @@
+class ShotOutcome < ApplicationRecord
+end

@@ -1,0 +1,2 @@
+class SwingType < ApplicationRecord
+end

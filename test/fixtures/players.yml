@@ -1,0 +1,13 @@
+one:
+  name: Test Player One
+  email: one@example.com
+  password_digest: <%= BCrypt::Password.create('password') %>
+  created_at: <%= Time.now %>
+  updated_at: <%= Time.now %>
+
+two:
+  name: Test Player Two
+  email: two@example.com
+  password_digest: <%= BCrypt::Password.create('password') %>
+  created_at: <%= Time.now %>
+  updated_at: <%= Time.now %>
